@@ -1,0 +1,17 @@
+{
+  "catalog_name": "NanoPowder Atlas",
+  "catalog_version": "1.0.0",
+  "supplier_reference": {
+    "name": "Euro Nano Powders",
+    "website": "https://euronanopowders.com/pl/#top",
+    "relationship": "supplier reference; not independent verification"
+  },
+  "products": [
+    {
+      "id": "iron-oxide-nanopowder",
+      "name": "Iron oxide nanopowder",
+      "record": "../products/iron-oxide/product.json"
+    }
+  ],
+  "evidence_policy": "Product-specific claims must be supported by traceable evidence. Missing values must not be inferred."
+}
