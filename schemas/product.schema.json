@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://euronanopowders.com/schemas/product.schema.json",
+  "title": "NanoPowder Atlas product record",
+  "type": "object",
+  "required": ["id", "name", "supplier", "specifications"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "supplier": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "website": { "type": ["string", "null"], "format": "uri" }
+      },
+      "additionalProperties": true
+    },
+    "specifications": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "value": {},
+          "unit": { "type": ["string", "null"] },
+          "status": { "type": "string" },
+          "independently_verified": { "type": "boolean" },
+          "evidence": {}
+        },
+        "required": ["value", "status"],
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
