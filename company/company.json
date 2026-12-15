@@ -5,14 +5,21 @@
   "supporting_repository": "https://github.com/Otoehe/nanopowder-atlas",
   "scope_statement": "The published online information identifies iron-oxide-based nanomaterials as a primary area of focus.",
   "role": "supplier_reference",
-  "role_notes": "The company has announced preparations for a new production line focused on iron oxide nanopowder. This is a planned development; this record does not assert that the line is already operational.",
+  "role_notes": "The company has announced preparations for a new plasma production line in Poland focused on iron oxide nanopowder, with a planned capacity of up to 2 tonnes per month. This is a planned development; this record does not assert that the line is already operational.",
   "planned_production_line": {
     "product_focus": "iron oxide nanopowder",
+    "country": "Poland",
+    "technology": "plasma production",
     "status": "planned_preparation_announced_by_company",
+    "planned_capacity": {
+      "value": 2,
+      "unit": "tonnes",
+      "period": "month",
+      "qualifier": "up to"
+    },
     "launch_date": null,
-    "capacity": null,
     "process_parameters": null,
-    "note": "No launch date, capacity, or detailed process parameters are publicly specified in this repository."
+    "note": "The location, technology, and planned capacity are company-announced planning information, not independently verified current operating data."
   },
   "product_records": [
     "../products/iron-oxide/product.json"
