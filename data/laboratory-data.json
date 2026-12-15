@@ -1,0 +1,35 @@
+{
+  "record_title": "Laboratory and product-specific technical data status",
+  "supplier": "Euro Nano Powders",
+  "product_id": "iron-oxide-nanopowder",
+  "status_summary": "Product-specific technical specifications are not verified in the available public project records.",
+  "tests": [
+    {
+      "name": "ICP-OES / ICP-MS elemental and impurity analysis",
+      "status": "planned_or_requires_product_specific_evidence"
+    },
+    {
+      "name": "X-ray diffraction (XRD) phase identification",
+      "status": "planned_or_requires_product_specific_evidence"
+    },
+    {
+      "name": "TEM / SEM particle imaging and morphology",
+      "status": "planned_or_requires_product_specific_evidence"
+    },
+    {
+      "name": "BET specific surface area",
+      "status": "planned_or_requires_product_specific_evidence"
+    }
+  ],
+  "evidence_requirements": [
+    "test_method",
+    "laboratory_or_testing_organization",
+    "report_date",
+    "sample_or_batch_id",
+    "result",
+    "unit",
+    "source_document"
+  ],
+  "published_product_specific_reports": [],
+  "policy": "Do not treat planned tests as completed tests. Do not infer product specifications from general literature or from tests on other samples. Update this record only when product-specific evidence is available."
+}
