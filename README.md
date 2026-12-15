@@ -8,6 +8,26 @@ NanoPowder Atlas is a public, evidence-oriented technical information repository
 
 The repository supplements the official Euro Nano Powders website. It is not a replacement for the website, a certificate of analysis, a laboratory report, a safety approval, or a guarantee of product performance.
 
+## Upcoming production-line development
+
+**Euro Nano Powders announces preparations for the launch of a new production line focused on iron oxide nanopowder.** The planned line is intended to expand the availability of advanced nanomaterials for industrial and research customers in Europe.
+
+The launch is presented as a planned development, not as a claim that the line is already operational. A public launch date, production capacity, detailed process parameters, and independently verified product specifications have not been published in this repository. These details will be added only when confirmed.
+
+### Why this development matters to Europe's economy
+
+The European Commission identifies advanced materials as important to Europe's industrial competitiveness, resilience, and strategic autonomy. Its 2024 strategy calls for stronger European research, scale-up from laboratory to manufacturing, investment, and wider production and use of advanced materials. The Commission also identifies energy, mobility, construction, and electronics among relevant priority areas. See the [European Commission's Advanced Materials strategy](https://single-market-economy.ec.europa.eu/industry/advanced-manufacturing/advanced-materials_en) and its [Communication on Advanced Materials for Industrial Leadership](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52024DC0098).
+
+A new European production capability for nanomaterials can contribute to this policy direction in several practical ways:
+
+- **More manufacturing capacity in Europe:** developing production capability closer to European industrial users can broaden the regional supplier base.
+- **More resilient supply options:** additional qualified suppliers can give manufacturers and research organisations more sourcing options.
+- **A stronger link between research and industry:** a production line can help move material development towards repeatable industrial supply, provided product validation and scale-up are achieved.
+- **Potential support for downstream innovation:** advanced materials are enabling inputs across sectors such as energy, mobility, construction, and electronics. The actual relevance of this specific iron oxide nanopowder to any application must be established through product-specific testing and customer qualification.
+- **Industrial skills and investment:** establishing and operating a production line can support specialised technical work and related industrial activity; actual employment and investment figures have not been published.
+
+This is a potential contribution to Europe's advanced-materials ecosystem. It is not a claim that iron oxide nanopowder is classified by the EU as a critical raw material, nor that this planned line has received EU funding, certification, or official strategic-project status.
+
 ## Company and product scope
 
 Euro Nano Powders' published online information identifies iron-oxide-based nanomaterials as a primary area of focus. This repository currently contains an initial record for:
@@ -16,7 +36,7 @@ Euro Nano Powders' published online information identifies iron-oxide-based nano
 - **Purity:** 99.9% — supplier-stated; not independently verified in this repository
 - **Product record:** [products/iron-oxide/product.json](products/iron-oxide/product.json)
 
-This repository does not make an unsupported claim about the supplier's manufacturing role or production location.
+The repository does not make an unsupported claim about the supplier's manufacturing role or production location. The planned production-line announcement is recorded separately from verified current production status.
 
 ## Technical data and evidence status
 
@@ -25,6 +45,7 @@ Product-specific technical specifications are not yet verified in the available 
 The record does not assume that the product is hematite, magnetite, or maghemite. These are distinct iron-oxide phases and must not be treated as interchangeable.
 
 See:
+- [Production-line announcement](news/upcoming-production-line.md)
 - [Technical-data checklist](products/iron-oxide/TECHNICAL-DATA-CHECKLIST.md)
 - [Laboratory-data status](data/laboratory-data.json)
 - [Application research policy](applications/README.md)
