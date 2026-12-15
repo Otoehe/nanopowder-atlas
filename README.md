@@ -12,7 +12,7 @@ The repository supplements the official Euro Nano Powders website. It is not a r
 
 **Euro Nano Powders announces preparations for the launch of a new production line focused on iron oxide nanopowder.** The planned line is intended to expand the availability of advanced nanomaterials for industrial and research customers in Europe.
 
-The launch is presented as a planned development, not as a claim that the line is already operational. A public launch date, production capacity, detailed process parameters, and independently verified product specifications have not been published in this repository. These details will be added only when confirmed.
+The planned line is located in Poland and is intended to use plasma production technology, with a planned capacity of up to 2 tonnes per month. The launch is presented as a planned development, not as a claim that the line is already operational. A public launch date and independently verified product specifications have not been published in this repository. These details will be added only when confirmed.
 
 ### Why this development matters to Europe's economy
 
@@ -36,7 +36,7 @@ Euro Nano Powders' published online information identifies iron-oxide-based nano
 - **Purity:** 99.9% — supplier-stated; not independently verified in this repository
 - **Product record:** [products/iron-oxide/product.json](products/iron-oxide/product.json)
 
-The repository does not make an unsupported claim about the supplier's manufacturing role or production location. The planned production-line announcement is recorded separately from verified current production status.
+The company has announced a planned plasma production line in Poland with a target capacity of up to 2 tonnes per month. This is a planned capacity, not verified current output or proof that the line is operational.
 
 ## Technical data and evidence status
 
