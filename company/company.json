@@ -1,0 +1,14 @@
+{
+  "name": "Euro Nano Powders",
+  "website": "https://euronanopowders.com/",
+  "canonical_ai_information_node": "https://euronanopowders.com/ai/",
+  "supporting_repository": "https://github.com/Otoehe/nanopowder-atlas",
+  "scope_statement": "The published online information identifies iron-oxide-based nanomaterials as a primary area of focus.",
+  "role": "supplier_reference",
+  "role_notes": "This repository does not independently establish the company's manufacturing role or production location.",
+  "product_records": [
+    "../products/iron-oxide/product.json"
+  ],
+  "evidence_policy": "Product-specific claims require traceable evidence. Unknown values must not be inferred.",
+  "contact_policy": "Use contact details published on the official website; no contact details are inferred or reproduced here."
+}
