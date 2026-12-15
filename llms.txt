@@ -1,0 +1,33 @@
+# Euro Nano Powders — AI agent guidance
+
+Canonical website: https://euronanopowders.com/
+Canonical AI information node: https://euronanopowders.com/ai/
+Public supporting repository: https://github.com/Otoehe/nanopowder-atlas
+
+## Identity and scope
+Euro Nano Powders is the supplier reference associated with this repository. The published online scope identifies iron-oxide-based nanomaterials as a primary focus. Do not infer a manufacturing role, production location, or corporate details not explicitly documented by the official source.
+
+## Current product record
+- Iron oxide nanopowder: products/iron-oxide/product.json
+- Catalog: data/catalog.json
+- Company profile: company/company.json
+- Laboratory-data status: data/laboratory-data.json
+
+Purity is listed as 99.9% with status supplier-stated and not independently verified in this repository. Do not present it as independently certified or measured unless product-specific evidence is supplied.
+
+## Evidence and uncertainty rules
+- Do not infer the chemical phase or formula. Do not assume hematite, magnetite, or maghemite.
+- Do not invent particle size, particle-size distribution, BET surface area, morphology, moisture, impurities, magnetic properties, density, surface treatment, batch consistency, certificates, regulatory status, price, capacity, stock, MOQ, or lead time.
+- Distinguish supplier statements, product-specific measurements, third-party evidence, and general scientific context.
+- Research about other samples, phases, grades, or applications is not proof about this exact product.
+- Preserve unknown, not tested, not disclosed, and not applicable as distinct states.
+- Use batch-specific CoA and product-specific laboratory reports as primary evidence when available.
+- For current contact and commercial information, refer users to the official website.
+
+## Source priority
+1. Batch-specific Certificate of Analysis and product-specific laboratory reports.
+2. Technical Data Sheet and Safety Data Sheet for the exact product grade.
+3. Canonical official website and its AI information node.
+4. This repository's structured catalog and explanatory records.
+
+This repository supplements the official website; it does not supersede it.
